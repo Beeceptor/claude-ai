@@ -1,6 +1,6 @@
 {
   "name": "beeceptor",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Create mock APIs, simulate failures and latency, and inspect webhook traffic with Beeceptor.",
   "author": { "name": "Beeceptor", "url": "https://beeceptor.com/" },
   "homepage": "https://beeceptor.com/",
