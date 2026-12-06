@@ -24,8 +24,7 @@ Send the GET request to the returned URL. Expect HTTP 200 and the JSON body you 
 
 | Component | Purpose |
 |---|---|
-| `mock-api-from-spec` skill | Build mocks from JSON, docs, specs, or descriptions |
-| `simulate-failures` skill | Errors, latency, rate limits, retry sequences |
+| `mock-api` skill | Build mock APIs, persistent CRUD resources, and stateful test flows |
 | `inspect-webhooks` skill | Catch-all receivers and request inspection |
 
 ## What Claude can do
