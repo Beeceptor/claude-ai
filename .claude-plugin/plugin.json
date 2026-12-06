@@ -1,8 +1,22 @@
 {
   "name": "beeceptor",
   "version": "1.0.0",
-  "description": "Create mock APIs, simulate failures and latency, and inspect webhook traffic with Beeceptor.",
-  "author": { "name": "Beeceptor", "url": "https://beeceptor.com/" },
+  "description": "Create working virtual services from specifications, reference documentation, PDFs, links, or plain-language requirements. Use Beeceptor for service virtualization: build virtual sandboxes, model stateful behavior, simulate failures and latency, and mock dependencies for development, testing, and sandbox integrations. Create catch-all endpoints to receive and inspect webhook events.",
+  "icon": "./logo.png",
+  "author": {
+    "name": "Beeceptor",
+    "url": "https://beeceptor.com/"
+  },
   "homepage": "https://beeceptor.com/",
-  "keywords": ["mock-api", "service-virtualization", "webhooks", "testing", "mcp"]
+  "documentationUrl": "https://beeceptor.com/docs/mcp-agentic-mode/",
+  "supportUrl": "https://app.beeceptor.com/contact",
+  "privacyPolicyUrl": "https://beeceptor.com/pages/privacy/",
+  "keywords": [
+    "mock-api",
+    "service-virtualization",
+    "webhooks",
+    "testing",
+    "virtual-services",
+    "openAPI"
+  ]
 }
